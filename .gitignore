@@ -1,0 +1,9 @@
+AdditionalFiles/
+IM/
+Logs/
+System/
+TMP/
+UserFiles/
+XRef/
+*.tmp
+*.factoryio
