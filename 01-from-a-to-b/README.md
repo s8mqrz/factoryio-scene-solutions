@@ -12,7 +12,7 @@ Beginner
 
 - TIA Portal V16
 - SIMATIC S7-1500 (software controller target in simulation)
-- S7-PLCSIM
+- S7-PLCSIM Advanced, over the Siemens PLCSIM Virtual Ethernet Adapter
 - Factory I/O
 - Factory I/O driver: Siemens S7-1200/1500
 
@@ -44,7 +44,7 @@ Conveyor runs while the sensor beam is clear and Factory IO runs. Box blocks the
 
 1. In TIA Portal V16, use **Project -> Retrieve** and select the `.zap16` archive in `tia/`.
 2. Compile the PLC program (hardware configuration and software).
-3. Start **S7-PLCSIM** and download the program to the simulated S7-1500.
+3. Start **S7-PLCSIM Advanced**, set its instance to use the **Siemens PLCSIM Virtual Ethernet Adapter**, and download the program to the simulated S7-1500. Plain PLCSIM will not work here — the Factory I/O driver needs a real Ethernet endpoint to connect to.
 4. In Factory I/O, open the built-in scene **1 - From A to B** from the scene library.
 5. Open **File -> Drivers**, select the **Siemens S7-1200/1500** driver and set the model to **S7-1500**.
 6. Press **Connect**, confirm the I/O points are mapped, then press **Run** in Factory I/O and put the PLC in RUN.

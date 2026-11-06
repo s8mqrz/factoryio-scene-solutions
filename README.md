@@ -6,8 +6,10 @@ PLC solutions for the 21 built-in scenes shipped with Factory I/O, written in TI
 
 - **TIA Portal V16** — programming and project archive (`.zap16`)
 - **SIMATIC S7-1500** — target controller
-- **S7-PLCSIM** — PLC simulation
-- **Factory I/O** — 3D scene simulation, connected through the **Siemens S7-PLCSIM** driver
+- **S7-PLCSIM Advanced** — PLC simulation, over the Siemens PLCSIM Virtual Ethernet Adapter
+- **Factory I/O** — 3D scene simulation, connected through the **Siemens S7-1200/1500** driver
+
+Plain S7-PLCSIM is not enough: the Factory I/O driver connects over Ethernet, and only PLCSIM Advanced exposes an endpoint it can reach.
 
 ## Scenes
 
