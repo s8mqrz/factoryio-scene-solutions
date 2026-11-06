@@ -13,7 +13,7 @@ PLC solutions for the 21 built-in scenes shipped with Factory I/O, written in TI
 
 | No | Scene | Difficulty | Status | Link |
 |---|---|---|---|---|
-| 01 | 1 - From A to B | Beginner | Not started | [01-from-a-to-b](01-from-a-to-b/) |
+| 01 | 1 - From A to B | Beginner | Done | [01-from-a-to-b](01-from-a-to-b/) |
 | 02 | 2 - From A to B (Set and Reset) | Beginner | Not started | [02-from-a-to-b-set-reset](02-from-a-to-b-set-reset/) |
 | 03 | 3 - Filling Tank (Timers) | Beginner | Not started | [03-filling-tank-timers](03-filling-tank-timers/) |
 | 04 | 4 - Queue of Items (Counters) | Beginner | Not started | [04-queue-of-items-counters](04-queue-of-items-counters/) |
@@ -57,8 +57,8 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 ## Known gaps
 
-- No solution has been written yet. Every scene is marked **Not started**.
-- No I/O map, logic listing, archive, or demo GIF exists in any scene folder — the READMEs are scaffolding with the sections left empty on purpose.
+- Only scene 01 is built. The other 20 are marked **Not started** and are scaffolding only — no I/O map, no logic listing, no archive, no demo GIF in any of them.
+- Difficulty bands (01-04 Beginner, 05-12 Intermediate, 13-21 Advanced) were assigned by hand, not taken from Factory I/O.
 
 ## License
 
