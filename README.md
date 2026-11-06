@@ -13,10 +13,10 @@ PLC solutions for the 21 built-in scenes shipped with Factory I/O, written in TI
 
 | No | Scene | Difficulty | Status | Link |
 |---|---|---|---|---|
-| 01 | From A to B | Beginner | Not started | [01-from-a-to-b](01-from-a-to-b/) |
-| 02 | From A to B (Set - Reset) | Beginner | Not started | [02-from-a-to-b-set-reset](02-from-a-to-b-set-reset/) |
-| 03 | Filling Tank (Timers) | Beginner | Not started | [03-filling-tank-timers](03-filling-tank-timers/) |
-| 04 | Queue of Items (Counters) | Beginner | Not started | [04-queue-of-items-counters](04-queue-of-items-counters/) |
+| 01 | 1 - From A to B | Beginner | Not started | [01-from-a-to-b](01-from-a-to-b/) |
+| 02 | 2 - From A to B (Set and Reset) | Beginner | Not started | [02-from-a-to-b-set-reset](02-from-a-to-b-set-reset/) |
+| 03 | 3 - Filling Tank (Timers) | Beginner | Not started | [03-filling-tank-timers](03-filling-tank-timers/) |
+| 04 | 4 - Queue of Items (Counters) | Beginner | Not started | [04-queue-of-items-counters](04-queue-of-items-counters/) |
 | 05 | Buffer Station | Intermediate | Not started | [05-buffer-station](05-buffer-station/) |
 | 06 | Converge Station | Intermediate | Not started | [06-converge-station](06-converge-station/) |
 | 07 | Separating Station | Intermediate | Not started | [07-separating-station](07-separating-station/) |
@@ -28,9 +28,9 @@ PLC solutions for the 21 built-in scenes shipped with Factory I/O, written in TI
 | 13 | Sorting Station | Advanced | Not started | [13-sorting-station](13-sorting-station/) |
 | 14 | Sorting by Height (Advanced) | Advanced | Not started | [14-sorting-by-height-advanced](14-sorting-by-height-advanced/) |
 | 15 | Elevator (Advanced) | Advanced | Not started | [15-elevator-advanced](15-elevator-advanced/) |
-| 16 | Pick & Place (XYZ) | Advanced | Not started | [16-pick-and-place-xyz](16-pick-and-place-xyz/) |
+| 16 | Pick & Place XYZ | Advanced | Not started | [16-pick-and-place-xyz](16-pick-and-place-xyz/) |
 | 17 | Assembler (Analog) | Advanced | Not started | [17-assembler-analog](17-assembler-analog/) |
-| 18 | Level Control (PID) | Advanced | Not started | [18-level-control-pid](18-level-control-pid/) |
+| 18 | Level Control | Advanced | Not started | [18-level-control-pid](18-level-control-pid/) |
 | 19 | Palletizer | Advanced | Not started | [19-palletizer](19-palletizer/) |
 | 20 | Production Line | Advanced | Not started | [20-production-line](20-production-line/) |
 | 21 | Automated Warehouse | Advanced | Not started | [21-automated-warehouse](21-automated-warehouse/) |
@@ -59,7 +59,6 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 - No solution has been written yet. Every scene is marked **Not started**.
 - No I/O map, logic listing, archive, or demo GIF exists in any scene folder — the READMEs are scaffolding with the sections left empty on purpose.
-- Scene titles follow the names shown in the Factory I/O scene library; they have not been re-verified against an installed copy of the application.
 
 ## License
 

@@ -1,4 +1,4 @@
-# Queue of Items (Counters)
+# 4 - Queue of Items (Counters)
 
 ## Objective
 
@@ -43,7 +43,7 @@ Ladder logic in text notation. Nothing written yet.
 1. In TIA Portal V16, use **Project -> Retrieve** and select the `.zap16` archive in `tia/`.
 2. Compile the PLC program (hardware configuration and software).
 3. Start **S7-PLCSIM** and download the program to the simulated S7-1500.
-4. In Factory I/O, open the built-in scene **Queue of Items (Counters)** from the scene library.
+4. In Factory I/O, open the built-in scene **4 - Queue of Items (Counters)** from the scene library.
 5. Open **File -> Drivers**, select the **Siemens S7-PLCSIM** driver and set the model to **S7-1500**.
 6. Press **Connect**, confirm the I/O points are mapped, then press **Run** in Factory I/O and put the PLC in RUN.
 
